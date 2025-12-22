@@ -3,6 +3,11 @@ import { HardhatRuntimeEnvironment } from "hardhat/types";
 
 const func: DeployFunction = async function (hre: HardhatRuntimeEnvironment) {
   const { deployer } = await hre.getNamedAccounts();
+  if (!deployer) {
+    throw new Error(
+      `Missing deployer account for network '${hre.network.name}'. Set PRIVATE_KEY in .env for Sepolia deployments.`,
+    );
+  }
   const { deploy } = hre.deployments;
 
   const deployedFHECounter = await deploy("FHECounter", {
