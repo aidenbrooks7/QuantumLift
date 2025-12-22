@@ -1,0 +1,126 @@
+.ql-card {
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  border-radius: 14px;
+  padding: 14px;
+  background: #ffffff;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.06);
+}
+
+.ql-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.ql-card-title {
+  font-size: 16px;
+  font-weight: 800;
+  color: #0f172a;
+  text-align: left;
+}
+
+.ql-card-subtitle {
+  margin-top: 4px;
+  font-size: 12px;
+  color: #64748b;
+  text-align: left;
+}
+
+.ql-pill {
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.ql-pill-live {
+  background: rgba(34, 197, 94, 0.14);
+  color: #166534;
+}
+
+.ql-pill-ended {
+  background: rgba(148, 163, 184, 0.35);
+  color: #334155;
+}
+
+.ql-metrics {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.ql-metric {
+  background: rgba(15, 23, 42, 0.03);
+  border: 1px solid rgba(15, 23, 42, 0.06);
+  border-radius: 12px;
+  padding: 10px;
+}
+
+.ql-metric-label {
+  font-size: 12px;
+  color: #64748b;
+  text-align: left;
+}
+
+.ql-metric-value {
+  font-size: 14px;
+  font-weight: 800;
+  color: #0f172a;
+  text-align: left;
+  margin-top: 2px;
+}
+
+.ql-section {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(15, 23, 42, 0.06);
+}
+
+.ql-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.ql-field-inline {
+  flex: 1;
+  text-align: left;
+}
+
+.ql-result {
+  margin-top: 10px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: rgba(37, 99, 235, 0.06);
+  border: 1px solid rgba(37, 99, 235, 0.15);
+  text-align: left;
+  font-size: 13px;
+  color: #0f172a;
+}
+
+.ql-result strong {
+  font-weight: 900;
+}
+
+.ql-error {
+  color: #b91c1c;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.ql-muted {
+  color: #64748b;
+  font-size: 13px;
+  text-align: left;
+}
+
+.ql-muted code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  font-size: 12px;
+}
+

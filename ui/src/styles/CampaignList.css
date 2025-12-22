@@ -1,0 +1,17 @@
+.ql-list-toolbar {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 12px;
+}
+
+.ql-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ql-muted {
+  color: #64748b;
+  font-size: 13px;
+}
+
